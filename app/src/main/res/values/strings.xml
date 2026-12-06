@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">NextGen AI</string>
+    <string name="app_tagline">Innovating Intelligence. Building Tomorrow.</string>
+    <string name="app_tagline_te">మేధస్సును ఆవిష్కరిస్తూ. రేపటిని నిర్మిస్తూ.</string>
+    <string name="firebase_ai_notice_en">AI Preview Mode: Live Gemini AI features require Firebase AI Logic. Showing clearly labeled sample outputs.</string>
+    <string name="firebase_ai_notice_te">AI ప్రివ్యూ మోడ్: లైవ్ Gemini AI కోసం Firebase AI Logic అవసరం. నమూనా అవుట్‌పుట్‌లు చూపబడుతున్నాయి.</string>
+    <string name="cd_hero_banner">NextGen AI 3D neural network core</string>
+    <string name="cd_academy_art">AI Learning Center 3D neural brain</string>
+    <string name="cd_lab_art">AI Innovation Lab quantum processor</string>
+</resources>
